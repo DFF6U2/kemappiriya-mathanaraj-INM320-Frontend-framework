@@ -1,0 +1,93 @@
+/* === Custom Bootstrap color overrides & variables ===
+   We set a custom primary color and some theme tokens.
+   Bootstrap 5 uses CSS variables that can be overridden. */
+
+:root{
+  --bs-primary: #1a73e8; /* custom primary (blue) */
+  --bs-body-bg: #f6f7fb; /* page background */
+  --bs-body-color: #232629;
+  --bs-card-bg: #ffffff;
+  --bs-border-radius: 12px;
+}
+
+/* Page base */
+body {
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #111217; /* darker, kept local so contrast is strong */
+  border-right: 1px solid rgba(255,255,255,0.03);
+}
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.9);
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background-color: rgba(26,115,232,0.12);
+  color: var(--bs-primary);
+}
+
+/* Avatar */
+.avatar {
+  width: 44px;
+  height: 44px;
+  font-weight: 600;
+}
+
+/* Stat cards */
+.stat-card {
+  border-radius: var(--bs-border-radius);
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stat-card .card-body h3 {
+  color: var(--bs-primary);
+  font-weight: 700;
+}
+
+/* Card radius & shadows */
+.card {
+  border-radius: calc(var(--bs-border-radius) - 2px);
+  box-shadow: 0 6px 18px rgba(36,37,40,0.04);
+}
+
+/* Search input (smaller, fit topbar) */
+.search-input {
+  min-width: 220px;
+  max-width: 320px;
+  border-radius: 10px;
+}
+
+/* List-group tweaks */
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid rgba(40,44,63,0.04);
+}
+
+/* small helpers */
+.small-muted { color: #9aa0a6; }
+
+/* Responsiveness for smaller screens (minimal) */
+@media (max-width: 767.98px) {
+  .sidebar { display: none; }
+  .search-input { min-width: 160px; }
+}
+
+/* utility for modal button */
+.btn-outline-primary {
+  border-radius: 8px;
+}
+
+
+
